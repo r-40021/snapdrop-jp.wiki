@@ -1,0 +1,1 @@
+誤訳の指摘や日本語訳の修正案は[Issue](https://github.com/r-40021/snapdrop-jp/issues)にお願いします。
