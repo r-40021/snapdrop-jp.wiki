@@ -1,6 +1,6 @@
 [Snapdrop JP に戻る](https://snap-jp.herokuapp.com/)
 
-## 使い方 / ディスカッション
+# 使い方 / ディスカッション
 * [Video Instructions](https://www.youtube.com/watch?v=4XN02GkcHUM) (謝辞: [TheiTeckHq](https://www.youtube.com/channel/UC_DUzWMb8gZZnAbISQjmAfQ))
 * [idownloadblog](http://www.idownloadblog.com/2015/12/29/snapdrop/)
 * [thenextweb](http://thenextweb.com/insider/2015/12/27/snapdrop-is-a-handy-web-based-replacement-for-apples-fiddly-airdrop-file-transfer-tool/)
@@ -10,37 +10,38 @@
 * [Reddit](https://www.reddit.com/r/Android/comments/et4qny/snapdrop_is_a_free_open_source_cross_platform/)
 * [Producthunt](https://www.producthunt.com/posts/snapdrop)
 
-## よくある(かもしれない)質問
-### PWAをインストールできない
+# よくある(かもしれない)質問
+## PWAをインストールできない
 Chromium 系ブラウザ(Chrome、Edge、Brave 等)を使っている場合は、アドレスバー右端の「インストール」ボタンをクリックすると簡単にインストールできます。(下図参照)
 
 ![PWAのインストール](https://user-images.githubusercontent.com/75155258/182784306-eb843db4-00f2-4339-b0a6-4667c899ec31.png)
 
 
-### 通信はサーバーを経由しますか？
+## 通信はサーバーを経由しますか？
 WebRTC がブラウザでサポートされている場合は P2P が使われ、端末間のみでデータの送受信が行われます。サーバーは通信相手の情報を取得するためにのみ使用され、ファイル転送のときにはサーバーを経由しません。
 
-### "デバイスの表示名"はどのように決められていますか？
-「デバイスの表示名」は、全国の市町村名の中からランダムに選ばれています。
+## "デバイスの表示名"はどのように決められていますか？
+「デバイスの表示名」は、全国の市区町村名の中からランダムに選ばれています。  
+自分が住んでいる市区町村名が出たらラッキーかもしれません！
 
-使用している市町村の名称の一覧は[[こちら|"デバイスの表示名"に使用される市町村名一覧]]からご覧いただけます。
+使用している市区町村の名称の一覧は[[こちら|"デバイスの表示名"に使用される市区町村名一覧]]からご覧いただけます。
 
-### 送信したファイルはサーバーに保存されますか？
+## 送信したファイルはサーバーに保存されますか？
 ファイルの送受信はサーバーを経由することなく行われるため、送信したファイルがサーバーに保存されることは一切ありません。そもそも、 Snapdrop JP にはデータベースがありません。
 
 気になる方は[サーバーのプログラム](https://github.com/r-40021/snapdrop-jp/blob/main/index.js)を見てみてください。仮にサーバーを経由してファイルの送受信が行われていたとしても、WebRTC によって転送中のファイルは暗号化されるので、サーバーはそれを読み取ることができません。
 
-### コンピューター間の通信は暗号化されますか？
+## コンピューター間の通信は暗号化されますか？
 はい。ファイルは WebRTC によって暗号化され、送信されます。
 
-### Snapdrop JP を多機能化しないのはなぜですか？
+## Snapdrop JP を多機能化しないのはなぜですか？
 Snapdrop JP はシンプルさを重視しています。機能を増やすと複雑で使いづらいアプリになる恐れがあるため、新機能案に関しては慎重に検討しています。
 
 Snapdrop JP を特殊な状況にも対応できるようにするのではなく、"普通の使い方"を快適にできるようにしていきたいです。シンプルにするために機能要求をお断りすることがありますが、そんなに落ち込む必要はありません。Snapdrop JP は、「ファイル転送機能」に特化していきます。
 
 ※ [Insanely Simple: The Obsession that Drives Apple's Success](https://www.amazon.com/Insanely-Simple-Ken-Segall-audiobook/dp/B007Z9686O) や [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555) を読むと、シンプルさについてもっと学ぶことができます。
 
-### Snapdrop JP を支援するにはどうしたらいいですか？
+## Snapdrop JP を支援するにはどうしたらいいですか？
 以下のような方法があります。
 
 * [本家「Snapdrop」の運営費を支援する](https://www.paypal.com/donate/?hosted_button_id=FTP9DXUR7LA7Q)
@@ -53,7 +54,7 @@ Snapdrop JP を特殊な状況にも対応できるようにするのではな�
 
 
 
-## サードパーティ製アプリ
+# サードパーティ製アプリ
 いくつかのサードパーティ製アプリの一覧です。
 
 この「Snapsrop JP」も同様にサードパーティ製アプリに含まれます。
