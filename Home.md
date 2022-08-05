@@ -10,7 +10,7 @@
 * [Reddit](https://www.reddit.com/r/Android/comments/et4qny/snapdrop_is_a_free_open_source_cross_platform/)
 * [Producthunt](https://www.producthunt.com/posts/snapdrop)
 
-## よくある質問
+## よくある(かもしれない)質問
 ### PWAをインストールできない
 Chromium 系ブラウザ(Chrome、Edge、Brave 等)を使っている場合は、[Snapdrop JP](https://snap-jp.herokuapp.com)を表示中に右上の「インストール」ボタンを押せば簡単にインストールできます。(下図参照)
 
@@ -21,6 +21,11 @@ Chromium 系ブラウザ(Chrome、Edge、Brave 等)を使っている場合は�
 WebRTC がブラウザでサポートされている場合は P2P が使われます。WebRTC はシグナリングサーバーを必要としますが、接続を確立するためにのみ使用され、ファイル転送には関与しません。
 
 ※シグナリングサーバー…通信相手の情報を得るためのサーバー
+
+### "デバイスの表示名"はどのように決められているのですか？
+「デバイスの表示名」は、全国の市町村名の中からランダムに選ばれています。
+
+使用している市町村の名称の一覧は[[こちら|"デバイスの表示名"に使用される市町村名一覧]]からご覧いただけます。
 
 ### プライバシーは守られていますか？送信したファイルは第三者のサーバーに保存されるのですか？
 送信したファイルがサーバーに保存されることは一切ありません。ファイルは送信者と受信者の間でのみやり取りされます。また、 Snapdrop JP はデータベースを持っていません。気になる方は[サーバー](https://github.com/r-40021/snapdrop-jp/blob/main/index.js)を見てみてください。仮に Snapdrop JP が転送されたファイルを見ることができたとしても、WebRTC によって転送中のファイルは暗号化されるので、サーバーはそれを読み取ることができません。
