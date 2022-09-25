@@ -10,23 +10,23 @@
 * [Reddit](https://www.reddit.com/r/Android/comments/et4qny/snapdrop_is_a_free_open_source_cross_platform/)
 * [Producthunt](https://www.producthunt.com/posts/snapdrop)
 
-# よくある(かもしれない)質問
-## PWAをインストールできない
+# よくある質問
+## PWA をインストールできない
 Chromium 系ブラウザ(Chrome、Edge、Brave 等)を使っている場合は、アドレスバー右端の「インストール」ボタンをクリックすると簡単にインストールできます。(下図参照)
 
-![PWAのインストール](https://user-images.githubusercontent.com/75155258/182784306-eb843db4-00f2-4339-b0a6-4667c899ec31.png)
+![PWA のインストール](https://user-images.githubusercontent.com/75155258/182784306-eb843db4-00f2-4339-b0a6-4667c899ec31.png)
 
 ## 通信相手のデバイスが画面に表示されるが、データの送受信ができない
 ファイアウォールの設定をご確認ください。  
-Linuxのfirewalldでは、ゾーンをpublicやworkではなくhomeに変更すると動作することが確認されています。(もっといい設定がある場合は[Issue](https://github.com/r-40021/snapdrop-jp/issues)で教えていただけると幸いです。)
+Linux の firewalld では、ゾーンを public や work ではなく home に変更すると動作することが確認されています。(もっといい設定がある場合は [Issue](https://github.com/r-40021/snapdrop-jp/issues) で教えていただけると幸いです。)
 
-また、Firefoxではデータの送信はできても受信ができないことがあります。お手数をおかけしますが、Chromium系のブラウザ(Chrome、Edge、Brave等)をご使用ください。  
+また、Firefox ではデータの送信はできても受信ができないことがあります。お手数をおかけしますが、Chromium 系のブラウザ(Chrome、Edge、Brave 等)をご使用ください。  
 
-普段Firefoxを使っていて、Snapdrop JPを使うためだけにブラウザを切り替えるのが面倒という場合は、[PWAのインストール](#PWAをインストールできない)が役立つと思います。  
-Snapdrop JPをアプリのようにホーム画面に配置したり、タスクバーやスタートメニューにピン留めしたりできるので便利です。
+普段Firefoxを使っていて、Snapdrop JP を使うためだけにブラウザを切り替えるのが面倒という場合は、[PWA のインストール](#PWA をインストールできない)が役立つと思います。  
+Snapdrop JP をアプリのようにホーム画面に配置したり、タスクバーやスタートメニューにピン留めしたりできるので便利です。
 
-Linuxの場合は、[ウェブサイトをアプリ化できるソフトウェア](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0236)があるので、そちらを使うのも一つの方法です。  
-Arch系ならAURから `yay -S webapp-manager` でインストールできます。
+Linux の場合は、[ウェブサイトをアプリ化できるソフトウェア](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0236)があるので、そちらを使うのも一つの方法です。  
+Arch 系なら AUR から `yay -S webapp-manager` でインストールできます。
 
 ## 通信はサーバーを経由しますか？
 WebRTC がブラウザでサポートされている場合は P2P が使われ、端末間のみでデータの送受信が行われます。サーバーは通信相手の情報を取得するためにのみ使用され、ファイル転送のときにはサーバーを経由しません。
@@ -48,7 +48,7 @@ WebRTC がブラウザでサポートされている場合は P2P が使われ�
 ## Snapdrop JP を多機能化しないのはなぜですか？
 Snapdrop JP はシンプルさを重視しています。機能を増やすと複雑で使いづらいアプリになる恐れがあるため、新機能案に関しては慎重に検討しています。
 
-Snapdrop JP を特殊な状況にも対応できるようにするのではなく、"普通の使い方"を快適にできるようにしていきたいです。シンプルにするために機能要求をお断りすることがありますが、そんなに落ち込む必要はありません。Snapdrop JP は、「ファイル転送機能」に特化していきます。
+Snapdrop JP を特殊な状況にも対応できるようにするのではなく、"普通の使い方"を快適にできるようにしていきたいです。シンプルにするために機能要求をお断りすることがありますが、そんなに落ち込む必要はありません。
 
 ※ [Insanely Simple: The Obsession that Drives Apple's Success](https://www.amazon.com/Insanely-Simple-Ken-Segall-audiobook/dp/B007Z9686O) や [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555) を読むと、シンプルさについてもっと学ぶことができます。
 
@@ -82,4 +82,4 @@ Snapdrop JP を特殊な状況にも対応できるようにするのではな�
 
 1. [SnapDrop VSCode Extension](https://github.com/Yash-Garg/snapdrop-vsc)
 
-1. 自由に作ってみよう！
+1. あなたも作ってみよう！
