@@ -22,7 +22,7 @@ Linux の firewalld では、ゾーンを public や work ではなく home に�
 
 また、Firefox ではデータの送信はできても受信ができないことがあります。お手数をおかけしますが、Chromium 系のブラウザ(Chrome、Edge、Brave 等)をご使用ください。  
 
-普段Firefoxを使っていて、Snapdrop JP を使うためだけにブラウザを切り替えるのが面倒という場合は、[PWA のインストール](#PWAをインストールできない)が役立つと思います。  
+普段Firefoxを使っていて、Snapdrop JP を使うためだけにブラウザを切り替えるのが面倒という場合は、[PWA のインストール](#PWA%20をインストールできない)が役立つと思います。  
 Snapdrop JP をアプリのようにホーム画面に配置したり、タスクバーやスタートメニューにピン留めしたりできるので便利です。
 
 Linux の場合は、[ウェブサイトをアプリ化できるソフトウェア](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0236)があるので、そちらを使うのも一つの方法です。  
