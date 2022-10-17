@@ -48,7 +48,7 @@ WebRTC がブラウザでサポートされている場合は P2P が使われ�
 ## Snapdrop JP を多機能化しないのはなぜですか？
 Snapdrop JP はシンプルさを重視しています。機能を増やすと複雑で使いづらいアプリになる恐れがあるため、新機能案に関しては慎重に検討しています。
 
-Snapdrop JP を特殊な状況にも対応できるようにするのではなく、"普通の使い方"を快適にできるようにしていきたいです。シンプルにするために機能要求をお断りすることがありますが、そんなに落ち込む必要はありません。
+Snapdrop JP を特殊な状況にも対応できるようにするのではなく、"普通の使い方"を快適にできるようにしていきたいです。それが故に新機能のご提案をお断りすることがありますがご了承下さい。
 
 ※ [Insanely Simple: The Obsession that Drives Apple's Success](https://www.amazon.com/Insanely-Simple-Ken-Segall-audiobook/dp/B007Z9686O) や [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555) を読むと、シンプルさについてもっと学ぶことができます。
 
@@ -63,12 +63,23 @@ Snapdrop JP を特殊な状況にも対応できるようにするのではな�
 * バグを修正してプルリクエストを出す
 * セキュリティの分析および提案を行う
 
+# "非公式の"インスタンス
+他の方が運営している、非公式インスタンスの一覧です。
 
+- https://snapdrop.k26.ch/
+- https://snapdrop.9pfs.repl.co/
+- https://filedrop.codext.de/
+- https://s.hoothin.com/
+- https://www.wulingate.com/
+- https://snapdrop.fairysoft.net/
+- https://airtransferer.web.app/
 
-# サードパーティ製アプリ
-いくつかのサードパーティ製アプリの一覧です。
+免責事項：上記のインスタンスを運営する方と Snapdrop および Snapdrop JP の運営者は一切関係がありません。上記のインスタンスについてコードチェック等の調査は行っていません。利用は自己責任でお願い致します。
 
-この「Snapsrop JP」も同様にサードパーティ製アプリに含まれます。
+# サードパーティー製アプリ
+サードパーティー製アプリの一例です。
+
+この「Snapsrop JP」も同様にサードパーティー製アプリに含まれます。
 
 1. [Snapdrop Desktop App](https://github.com/alextwothousand/snapdrop-desktop) Electron 製アプリです。 (謝辞: [alextwothousand!](https://github.com/alextwothousand/)).
 
