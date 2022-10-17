@@ -50,7 +50,7 @@ Snapdrop JP はシンプルさを重視しています。機能を増やすと�
 
 Snapdrop JP を特殊な状況にも対応できるようにするのではなく、"普通の使い方"を快適にできるようにしていきたいです。それが故に新機能のご提案をお断りすることがありますがご了承下さい。
 
-※ [Insanely Simple: The Obsession that Drives Apple's Success](https://www.amazon.com/Insanely-Simple-Ken-Segall-audiobook/dp/B007Z9686O) や [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555) を読むと、シンプルさについてもっと学ぶことができます。
+※ [Insanely Simple: The Obsession that Drives Apple's Success](https://www.amazon.com/Insanely-Simple-Ken-Segall-audiobook/dp/B007Z9686O) や [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555) を読むと、シンプルさについてより学ぶことができます。
 
 ## Snapdrop JP を支援するにはどうしたらいいですか？
 以下のような方法があります。
@@ -74,7 +74,7 @@ Snapdrop JP を特殊な状況にも対応できるようにするのではな�
 - https://snapdrop.fairysoft.net/
 - https://airtransferer.web.app/
 
-免責事項：上記のインスタンスを運営する方と Snapdrop および Snapdrop JP の運営者は一切関係がありません。上記のインスタンスについてコードチェック等の調査は行っていません。利用は自己責任でお願い致します。
+免責事項：上記のインスタンスを運営する方と Snapdrop および Snapdrop JP の運営者は一切関係がありません。また、上記のインスタンスについてコードチェック等の検証は行っていません。利用は自己責任でお願い致します。
 
 # サードパーティー製アプリ
 サードパーティー製アプリの一例です。
