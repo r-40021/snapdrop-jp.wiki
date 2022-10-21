@@ -14,7 +14,8 @@
 ## PWAをインストールできない
 Chromium 系ブラウザ(Chrome、Edge、Brave 等)を使っている場合は、アドレスバー右端の「インストール」ボタンをクリックすると簡単にインストールできます。(下図参照)
 
-![PWA のインストール](https://user-images.githubusercontent.com/75155258/182784306-eb843db4-00f2-4339-b0a6-4667c899ec31.png)
+![PWA のインストール](https://user-images.githubusercontent.com/75155258/197235496-1c924610-3ef3-4e31-83e6-b9d007f9a93c.png)
+
 
 ## 通信相手のデバイスが画面に表示されるが、データの送受信ができない
 ファイアウォールの設定をご確認ください。  
