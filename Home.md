@@ -12,7 +12,7 @@
 
 # よくある質問
 ## PWAをインストールできない
-Chromium 系ブラウザ(Chrome、Edge、Brave 等)を使っている場合は、アドレスバー右端の「インストール」ボタンをクリックすると簡単にインストールできます。(下図参照)
+Chromium 系ブラウザー (Chrome、Edge、Brave 等) を使用している場合は、アドレスバー右端の「インストール」ボタンをクリックすると簡単にインストールできます。(下図参照)
 
 ![PWA のインストール](https://user-images.githubusercontent.com/75155258/197235496-1c924610-3ef3-4e31-83e6-b9d007f9a93c.png)
 
@@ -21,9 +21,9 @@ Chromium 系ブラウザ(Chrome、Edge、Brave 等)を使っている場合は�
 ファイアウォールの設定をご確認ください。  
 Linux の firewalld では、ゾーンを public や work ではなく home に変更すると動作することが確認されています。(もっといい設定がある場合は [Issue](https://github.com/r-40021/snapdrop-jp/issues) で教えていただけると幸いです。)
 
-また、Firefox ではデータの送信はできても受信ができないことがあります。お手数をおかけしますが、Chromium 系のブラウザ(Chrome、Edge、Brave 等)をご使用ください。  
+また、Firefox ではデータの送信はできても受信ができないことがあります。お手数をおかけしますが、Chromium 系のブラウザー (Chrome、Edge、Brave 等) をご使用ください。  
 
-普段Firefoxを使っていて、Snapdrop JP を使うためだけにブラウザを切り替えるのが面倒という場合は、[PWA のインストール](#PWAをインストールできない)が役立つと思います。  
+普段 Firefox を使っていて、Snapdrop JP を使うためだけにブラウザを切り替えるのが面倒という場合は、[PWA のインストール](#PWAをインストールできない)が役立つと思います。  
 Snapdrop JP をアプリのようにホーム画面に配置したり、タスクバーやスタートメニューにピン留めしたりできるので便利です。
 
 Linux の場合は、[ウェブサイトをアプリ化できるソフトウェア](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0236)があるので、そちらを使うのも一つの方法です。  
@@ -41,7 +41,7 @@ WebRTC がブラウザでサポートされている場合は P2P が使われ�
 ## 送信したファイルはサーバーに保存されますか？
 ファイルの送受信はサーバーを経由することなく行われるため、送信したファイルがサーバーに保存されることは一切ありません。そもそも、 Snapdrop JP にはデータベースがありません。
 
-気になる方は[サーバーのプログラム](https://github.com/r-40021/snapdrop-jp/blob/main/index.js)を見てみてください。仮にサーバーを経由してファイルの送受信が行われていたとしても、WebRTC によって転送中のファイルは暗号化されるので、サーバーはそれを読み取ることができません。
+気になる方は[サーバーのプログラム](https://github.com/r-40021/snapdrop-jp/blob/main/index.js)をご覧ください。もっとも、サーバーを経由してファイルの送受信が行われていたとしても、WebRTC によって転送中のファイルは暗号化されるのでサーバーはそれを読み取ることができません。
 
 ## コンピューター間の通信は暗号化されますか？
 はい。ファイルは WebRTC によって暗号化され、送信されます。
@@ -59,7 +59,7 @@ Snapdrop JP を特殊な状況にも対応できるようにするのではな�
 * [本家「Snapdrop」の運営費を支援する](https://www.paypal.com/donate/?hosted_button_id=FTP9DXUR7LA7Q)
 * [バグ報告、フィードバック、提案](https://github.com/r-40021/snapdrop-jp/issues)
 <br>問題によっては本家の方の修正が必要になることもありますが、よくわからない場合はとりあえず Snapdrop JP の Issue に報告してください。日本語での相談も大歓迎です。
-<br>必要に応じて日本語版の開発者が本家の方に Issue を出します。
+<br>必要に応じて Snapdrop JP の開発者が本家の方に Issue を出します。
 * [SNS で Snapdrop JP をシェアする](https://twitter.com/intent/tweet?text=https://snap-jp.herokuapp.com)
 * バグを修正してプルリクエストを出す
 * セキュリティの分析および提案を行う
