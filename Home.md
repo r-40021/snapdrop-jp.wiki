@@ -1,4 +1,4 @@
-[Snapdrop JP に戻る](https://snap-jp.herokuapp.com/)
+[Snapdrop JP に戻る](https://share.frogapp.net)
 
 # 使い方 / ディスカッション
 * [Video Instructions](https://www.youtube.com/watch?v=4XN02GkcHUM) (謝辞: [TheiTeckHq](https://www.youtube.com/channel/UC_DUzWMb8gZZnAbISQjmAfQ))
