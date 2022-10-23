@@ -78,11 +78,11 @@ Snapdrop JP を特殊な状況にも対応できるようにするのではな�
 免責事項：上記のインスタンスを運営する方と Snapdrop および Snapdrop JP の運営者は一切関係がありません。また、上記のインスタンスについてコードチェック等の検証は行っていません。利用は自己責任でお願い致します。
 
 # サードパーティ製アプリ
-サードパーティー製アプリの一例です。
+サードパーティ製アプリの一例です。
 
-この「Snapsrop JP」も同様にサードパーティー製アプリに含まれます。
+この「Snapsrop JP」も同様にサードパーティ製アプリに含まれます。
 
-1. [Snapdrop Desktop App](https://github.com/alextwothousand/snapdrop-desktop) Electron 製アプリです。 (謝辞: [alextwothousand!](https://github.com/alextwothousand/)).
+1. [Snapdrop Desktop App](https://github.com/alextwothousand/snapdrop-desktop) Electron 製デスクトップアプリです。 (謝辞: [alextwothousand!](https://github.com/alextwothousand/)).
 
 1. [Snapdrop Android App](https://github.com/fm-sys/snapdrop-android) 他のアプリで「共有」ボタンを押すだけで手軽に Snapdrop でファイルを共有できます。
 
