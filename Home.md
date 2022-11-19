@@ -74,6 +74,7 @@ Snapdrop JP を特殊な状況にも対応できるようにするのではな�
 - https://www.wulingate.com/
 - https://snapdrop.fairysoft.net/
 - https://airtransferer.web.app/
+- https://drop.wuyuan.dev/
 
 免責事項：上記のインスタンスを運営する方と Snapdrop および Snapdrop JP の運営者は一切関係がありません。また、上記のインスタンスについてコードチェック等の検証は行っていません。利用は自己責任でお願い致します。
 
