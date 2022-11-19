@@ -56,11 +56,11 @@ Snapdrop JP を特殊な状況にも対応できるようにするのではな�
 ## Snapdrop JP を支援するにはどうしたらいいですか？
 以下のような方法があります。
 
-* [本家「Snapdrop」の運営費を支援する](https://www.paypal.com/donate/?hosted_button_id=FTP9DXUR7LA7Q)
+* [本家「Snapdrop」の運営費を支援する](https://www.paypal.com/donate/?hosted_button_id=MG8GV7YCYT352)
 * [バグ報告、フィードバック、提案](https://github.com/r-40021/snapdrop-jp/issues)
 <br>問題によっては本家の方の修正が必要になることもありますが、よくわからない場合はとりあえず Snapdrop JP の Issue に報告してください。日本語での相談も大歓迎です。
 <br>必要に応じて Snapdrop JP の開発者が本家の方に Issue を出します。
-* [SNS で Snapdrop JP をシェアする](https://twitter.com/intent/tweet?text=https://snap-jp.herokuapp.com)
+* [SNS で Snapdrop JP をシェアする](https://twitter.com/intent/tweet?text=https://share.frogapp.net/)
 * バグを修正してプルリクエストを出す
 * セキュリティの分析および提案を行う
 
