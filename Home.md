@@ -1,6 +1,6 @@
 [Snapdrop JP に戻る](https://share.frogapp.net)
 
-# 使い方 / ディスカッション
+# 使い方の説明 / フォーラム
 * [Video Instructions](https://www.youtube.com/watch?v=4XN02GkcHUM) (謝辞: [TheiTeckHq](https://www.youtube.com/channel/UC_DUzWMb8gZZnAbISQjmAfQ))
 * [idownloadblog](http://www.idownloadblog.com/2015/12/29/snapdrop/)
 * [thenextweb](http://thenextweb.com/insider/2015/12/27/snapdrop-is-a-handy-web-based-replacement-for-apples-fiddly-airdrop-file-transfer-tool/)
@@ -12,7 +12,7 @@
 
 # よくある質問
 ## PWAをインストールできない
-Chromium 系ブラウザー (Chrome、Edge、Brave 等) を使用している場合は、アドレスバー右端の「インストール」ボタンをクリックすると簡単にインストールできます。(下図参照)
+Chromium 系ブラウザー (Chrome、Edge、Vivaldi、Brave 等) を使用している場合は、アドレスバー右端の「インストール」ボタンをクリックすると簡単にインストールできます。(下図参照)
 
 ![PWA のインストール](https://user-images.githubusercontent.com/75155258/197235496-1c924610-3ef3-4e31-83e6-b9d007f9a93c.png)
 
@@ -21,7 +21,7 @@ Chromium 系ブラウザー (Chrome、Edge、Brave 等) を使用している場
 ファイアウォールの設定をご確認ください。  
 Linux の firewalld では、ゾーンを public や work ではなく home に変更すると動作することが確認されています。(もっといい設定がある場合は [Issue](https://github.com/r-40021/snapdrop-jp/issues) で教えていただけると幸いです。)
 
-また、Firefox ではデータの送信はできても受信ができないことがあります。お手数をおかけしますが、Chromium 系のブラウザー (Chrome、Edge、Brave 等) をご使用ください。  
+また、Firefox ではデータの送信はできても受信ができないことがあります。お手数をおかけしますが、Chromium 系のブラウザー (Chrome、Edge、Vivaldi、Brave 等) をご使用ください。  
 
 普段 Firefox を使っていて、Snapdrop JP を使うためだけにブラウザを切り替えるのが面倒という場合は、[PWA のインストール](#PWAをインストールできない)が役立つと思います。  
 Snapdrop JP をアプリのようにホーム画面に配置したり、タスクバーやスタートメニューにピン留めしたりできるので便利です。
@@ -34,14 +34,13 @@ WebRTC がブラウザでサポートされている場合は P2P が使われ�
 
 ## "デバイスの表示名"はどのように決められていますか？
 「デバイスの表示名」は、全国の市区町村名の中からランダムに選ばれています。  
-自分が住んでいる市区町村名が出たらラッキーかもしれません！
 
 使用している市区町村の名称の一覧は[[こちら|"デバイスの表示名"に使用される市区町村名一覧]]からご覧いただけます。
 
 ## 送信したファイルはサーバーに保存されますか？
 ファイルの送受信はサーバーを経由することなく行われるため、送信したファイルがサーバーに保存されることは一切ありません。そもそも、 Snapdrop JP にはデータベースがありません。
 
-気になる方は[サーバーのプログラム](https://github.com/r-40021/snapdrop-jp/blob/main/app.js)をご覧ください。もっとも、サーバーを経由してファイルの送受信が行われていたとしても、WebRTC によって転送中のファイルは暗号化されるのでサーバーはそれを読み取ることができません。
+気になる方は[サーバーのプログラム](https://github.com/r-40021/snapdrop-jp/blob/main/app.js)をご覧ください。もっとも、サーバーを経由してファイルの送受信が行われていたとしても、WebRTC によって転送中のファイルは暗号化されるのでサーバーではそれを読み取ることができません。
 
 ## コンピューター間の通信は暗号化されますか？
 はい。ファイルは WebRTC によって暗号化され、送信されます。
@@ -49,7 +48,7 @@ WebRTC がブラウザでサポートされている場合は P2P が使われ�
 ## Snapdrop JP を多機能化しないのはなぜですか？
 Snapdrop JP はシンプルさを重視しています。機能を増やすと複雑で使いづらいアプリになる恐れがあるため、新機能案に関しては慎重に検討しています。
 
-Snapdrop JP を特殊な状況にも対応できるようにするのではなく、"普通の使い方"を快適にできるようにしていきたいです。それが故に新機能のご提案をお断りすることがありますがご了承下さい。
+Snapdrop JP は「手軽なファイル共有アプリ」に焦点を当てており、特殊な使い方に対応するつもりはありません。それが故に新機能のご提案をお断りすることがありますがご了承下さい。
 
 ※ [Insanely Simple: The Obsession that Drives Apple's Success](https://www.amazon.com/Insanely-Simple-Ken-Segall-audiobook/dp/B007Z9686O) や [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555) を読むと、シンプルさについてより学ぶことができます。
 
@@ -95,4 +94,4 @@ Snapdrop JP を特殊な状況にも対応できるようにするのではな�
 
 1. [SnapDrop VSCode Extension](https://github.com/Yash-Garg/snapdrop-vsc)
 
-1. あなたも作ってみよう！
+1. その他、開発大歓迎！
